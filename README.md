@@ -24,6 +24,4 @@ Django backend for spam and phishing email detection using ML models.
 - Linux
 - API Design
 
-## Profiles
-- LinkedIn: add-link
-- LeetCode: add-link
+ 
