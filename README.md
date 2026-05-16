@@ -1,27 +1,40 @@
 # Hi, I'm Tejas 👋
 
-Final-year Computer Science student focused on backend development, system monitoring, and software engineering fundamentals.
+Final-year Computer Science Engineering student focused on backend systems, APIs, automation, and software engineering fundamentals.
+
+Interested in building reliable backend applications, monitoring tools, and developer-focused systems using Python, Django, JavaScript, and Linux.
+
+---
 
 ## Tech Stack
-- Python
-- Django
-- REST APIs
-- SQL
-- Linux
-- Git
+
+### Languages
+Python • JavaScript • SQL
+
+### Backend & Tools
+Django • REST APIs • Linux • Git • Playwright • Selenium
+
+---
 
 ## Projects
 
-### System Health Monitoring Engine
-Python-based monitoring system for tracking CPU, memory, and process activity.
+### System Monitoring Engine
+Built a Python-based monitoring system for tracking CPU, memory, disk, and process-level metrics in real time using Linux system utilities.
 
 ### VigilAI
-Django backend for spam and phishing email detection using ML models.
+Developed a Django backend service for phishing and spam email detection with REST API integration and structured request handling.
+
+---
 
 ## Currently Learning
-- Data Structures & Algorithms
-- Backend Systems
-- Linux
-- API Design
 
- 
+- Data Structures & Algorithms
+- Backend Architecture
+- System Design Fundamentals
+- Linux & Networking
+
+---
+
+## Interests
+
+Backend Engineering • Automation • Monitoring Systems • Developer Tools
